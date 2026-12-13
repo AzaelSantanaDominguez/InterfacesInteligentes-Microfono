@@ -1,8 +1,15 @@
+
 # Interfaces Multimodales: cámara y micrófono en Unity
 
 Práctica de Interfaces Inteligentes sobre el uso de componentes de entrada en Unity: el **micrófono** (`Microphone`) y la **cámara** (`WebCamTexture`), además de la reproducción de sonido con `AudioSource`.
 
 - **Vídeo:**
+
+
+
+https://github.com/user-attachments/assets/a672dc0b-5ed4-4573-87ab-1e921036a4b9
+
+
 
 ## Escenas
 
